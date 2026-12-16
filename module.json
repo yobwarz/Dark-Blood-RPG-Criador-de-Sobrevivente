@@ -2,7 +2,7 @@
   "id": "sangue-escuro-criador-sobrevivente",
   "title": "Sangue Escuro — Criador de Sobrevivente",
   "description": "Criação guiada exclusiva do Sangue Escuro: perfis, sete atributos, perícias, habilidades, equipamentos, imagens e revisão do Mestre. Integração opcional com Escolha seu Sobrevivente.",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "authors": [
     {
       "name": "Yob Warz",
@@ -33,8 +33,11 @@
   "styles": [
     "assets/criador.css"
   ],
-  "license": "LICENSE",
+  "license": "https://github.com/yobwarz/Dark-Blood-RPG-Criador-de-Sobrevivente/blob/main/LICENSE.md",
+  "readme": "https://github.com/yobwarz/Dark-Blood-RPG-Criador-de-Sobrevivente/blob/main/README.md",
+  "bugs": "https://github.com/yobwarz/Dark-Blood-RPG-Criador-de-Sobrevivente/issues",
+  "changelog": "https://github.com/yobwarz/Dark-Blood-RPG-Criador-de-Sobrevivente/releases",
   "url": "https://github.com/yobwarz/Dark-Blood-RPG-Criador-de-Sobrevivente",
   "manifest": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Criador-de-Sobrevivente/main/module.json",
-  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Criador-de-Sobrevivente/v0.1.1/dist/sangue-escuro-criador-sobrevivente.zip"
+  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Criador-de-Sobrevivente/v0.1.3/dist/sangue-escuro-criador-sobrevivente.zip"
 }
